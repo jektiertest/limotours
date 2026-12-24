@@ -9,9 +9,9 @@
 <meta property="og:title" content="Limo Tours — Red Sea tours from Marsa Alam">
 <meta property="og:description" content="Dolphin House, Sataya, Hamata, Wadi El Gemal, desert safari and Luxor — prices in euros, booking on WhatsApp.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="img/hero.webp">
+<meta property="og:image" content="hero.webp">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="img/hero-sm.webp" imagesrcset="img/hero-sm.webp 900w, img/hero.webp 1800w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="hero-sm.webp" imagesrcset="hero-sm.webp 900w, hero.webp 1800w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
@@ -366,7 +366,7 @@ html[dir="rtl"] .drawer{transform:translateX(102%)}
 
   <section class="hero">
     <div class="hero-bg" id="heroBg">
-      <img id="heroImg" src="img/hero.webp" srcset="img/hero-sm.webp 900w, img/hero.webp 1800w"
+      <img id="heroImg" src="hero.webp" srcset="hero-sm.webp 900w, hero.webp 1800w"
            sizes="100vw" width="1800" height="1013" alt="The Red Sea coast at Marsa Alam"
            fetchpriority="high" decoding="async">
     </div>
@@ -484,7 +484,7 @@ html[dir="rtl"] .drawer{transform:translateX(102%)}
   };
   var UNIT_LABEL = { person: "per person", quad: "per quad", buggy: "per buggy", boat: "per boat" };
   var CART_KEY = "limo_cart_en_v1";
-  // Intrinsic sizes of the photos in img/ (width, height).
+  // Intrinsic sizes of the photos in  (width, height).
   var IMG_DIMS = {
     hero: [1800, 1013], "hero-sm": [900, 506],
     samadai: [1024, 768], mubarak: [720, 405], sataya: [1024, 1024], sataya2: [1024, 768],
@@ -542,8 +542,8 @@ html[dir="rtl"] .drawer{transform:translateX(102%)}
 
     var heroImg = $("#heroImg");
     if (heroImg && s.heroImage) {
-      heroImg.src = "img/" + s.heroImage + ".webp";
-      if (s.heroImage === "hero") heroImg.srcset = "img/hero-sm.webp 900w, img/hero.webp 1800w";
+      heroImg.src = "" + s.heroImage + ".webp";
+      if (s.heroImage === "hero") heroImg.srcset = "hero-sm.webp 900w, hero.webp 1800w";
       else heroImg.removeAttribute("srcset");
     }
     if (s.heroTitle) $("#heroTitle").innerHTML = String(s.heroTitle).replace(/\n/g, "<br>").replace(/\*(.+?)\*/g, "<em>$1</em>");
@@ -574,7 +574,7 @@ html[dir="rtl"] .drawer{transform:translateX(102%)}
 
     var o = s.owner || {};
     $("#ownerCard").innerHTML =
-      '<div class="owner-ph">' + (o.image ? '<img src="img/' + esc(o.image) + '.webp" alt="' + esc(o.name || "") + '">' : "<span>LT</span>") + "</div>" +
+      '<div class="owner-ph">' + (o.image ? '<img src="' + esc(o.image) + '.webp" alt="' + esc(o.name || "") + '">' : "<span>LT</span>") + "</div>" +
       "<b>" + esc(o.name || "Limo Tours") + "</b><i>" + esc(o.role || "Tours desk — Marsa Alam") + "</i>" +
       "<p>" + esc(o.text || "") + "</p>";
 
@@ -617,7 +617,7 @@ html[dir="rtl"] .drawer{transform:translateX(102%)}
         : '<div class="price ask"><b>Price on request</b><span>depends on your hotel &amp; group</span></div>';
       return '<article class="card rv" data-id="' + esc(t.id) + '">' +
         '<div class="card-img">' +
-        (t.img ? '<img src="img/' + esc(t.img) + '.webp" alt="' + esc(t.ar) + '"' + imgDims(t.img) + ' loading="lazy" decoding="async">' : "") +
+        (t.img ? '<img src="' + esc(t.img) + '.webp" alt="' + esc(t.ar) + '"' + imgDims(t.img) + ' loading="lazy" decoding="async">' : "") +
         '<span class="tag">' + esc(CATS[t.cat] || "") + "</span>" +
         (t.dur ? '<span class="dur">⏱ ' + esc(t.dur) + "</span>" : "") +
         "</div>" +
@@ -712,7 +712,7 @@ html[dir="rtl"] .drawer{transform:translateX(102%)}
             '<button data-cdec="' + esc(l.id) + '" aria-label="Less">−</button><span>' + l.children + "</span>" +
             '<button data-cinc="' + esc(l.id) + '" aria-label="More">+</button></div>';
         }
-        return '<div class="line"><img src="img/' + esc(t.img || "hero-sm") + '.webp" alt=""' + imgDims(t.img || "hero-sm") + '>' +
+        return '<div class="line"><img src="' + esc(t.img || "hero-sm") + '.webp" alt=""' + imgDims(t.img || "hero-sm") + '>' +
           '<div class="line-main"><b>' + esc(t.ar) + "</b><span>" + money(t.price) + " " + (UNIT_LABEL[unit] || "") + "</span>" +
           qty + kids + "</div>" +
           '<div class="line-price">' + money(lineTotal(l)) + "</div></div>";
