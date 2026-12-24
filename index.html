@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Limo Tours — Red Sea tours from Marsa Alam</title>
+<meta name="description" content="Boat trips, snorkeling, desert safaris and beach days in Marsa Alam and the Red Sea. Prices in euros, confirmed dates, and direct booking on WhatsApp.">
+<meta name="theme-color" content="#04141c">
+<meta property="og:title" content="Limo Tours — Red Sea tours from Marsa Alam">
+<meta property="og:description" content="Dolphin House, Sataya, Hamata, Wadi El Gemal, desert safari and Luxor — prices in euros, booking on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="img/hero-sm.webp" imagesrcset="img/hero-sm.webp 900w, img/hero.webp 1800w" imagesizes="100vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style nonce="__NONCE__">
+:root{
+  --ink:#04141c;
+  --navy:#062733;
+  --navy2:#0a3543;
+  --teal:#0d7c8a;
+  --turq:#2bb3b8;
+  --gold:#c9a227;
+  --gold2:#e8cf8b;
+  --sand:#f7f2e8;
+  --sand2:#efe6d6;
+  --line:rgba(6,39,51,.12);
+  --muted:#5c6b70;
+  --shadow:0 18px 50px -22px rgba(4,20,28,.45);
+  --r:18px;
+  --wrap:1200px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--sand);color:var(--ink);
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-weight:400;line-height:1.7;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:600;letter-spacing:-.015em;font-family:"Playfair Display",Georgia,serif}
+.eyebrow{
+  display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;
+  color:var(--gold);text-transform:uppercase;
+}
+.lead{color:var(--muted);font-size:16.5px;max-width:60ch}
+.fine{color:var(--muted);font-size:13px;margin:10px 0 0}
+.err{color:#b3261e;font-size:13px;margin:8px 0 0;min-height:0}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:15px;cursor:pointer;transition:.25s ease;
+  white-space:nowrap;background:transparent;color:inherit;
+}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2a1f00;box-shadow:0 10px 26px -12px rgba(201,162,39,.85)}
+.btn-gold:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.7)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--navy2)}
+.btn-sm{padding:9px 18px;font-size:13.5px}
+.btn-lg{padding:16px 34px;font-size:16px}
+.btn-block{width:100%}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;inset-inline:0;top:0;z-index:60;transition:.3s ease;padding:14px 0}
+.hdr-in{
+  max-width:var(--wrap);margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:18px;justify-content:space-between;
+}
+.hdr.solid{background:rgba(4,20,28,.92);backdrop-filter:blur(14px);padding:9px 0;box-shadow:0 10px 30px -20px #000}
+.brand{display:flex;align-items:center;gap:11px;color:#fff}
+.brand-mark{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid rgba(232,207,139,.75);color:var(--gold2);
+  font-family:"Playfair Display",serif;font-weight:700;font-size:17px;letter-spacing:.05em;
+  background:radial-gradient(circle at 30% 25%,rgba(232,207,139,.22),transparent 70%);
+  flex:0 0 auto;
+}
+.brand-txt{display:flex;flex-direction:column;line-height:1.25}
+.brand-txt b{font-family:"Playfair Display",serif;font-size:17.5px;letter-spacing:.14em;font-weight:600;white-space:nowrap}
+.brand-txt i{font-style:normal;font-size:9.5px;letter-spacing:.1em;color:rgba(255,255,255,.62);white-space:nowrap}
+.nav{display:none;gap:26px;align-items:center}
+.nav a{color:rgba(255,255,255,.86);font-size:14.5px;font-weight:500;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:.25s}
+.nav a:hover::after{transform:scaleX(1)}
+.hdr-actions{display:flex;align-items:center;gap:10px}
+.burger{display:grid;gap:5px;background:none;border:0;padding:8px;cursor:pointer}
+.burger span{width:22px;height:1.6px;background:#fff;display:block;transition:.25s}
+.burger.on span:nth-child(1){transform:translateY(6.6px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-6.6px) rotate(-45deg)}
+.nav.open{
+  display:flex;flex-direction:column;position:absolute;top:100%;inset-inline:0;
+  background:rgba(4,20,28,.98);padding:18px 24px 26px;gap:16px;border-top:1px solid rgba(255,255,255,.1);
+}
+@media(min-width:960px){
+  .nav{display:flex}
+  .burger{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:94svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink)}
+.hero-bg{position:absolute;inset:0;background:var(--ink);transform:scale(1.04);animation:slowzoom 24s ease-in-out infinite alternate}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
+@keyframes slowzoom{to{transform:scale(1.12)}}
+.hero-veil{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(4,20,28,.78) 0%,rgba(4,20,28,.46) 32%,rgba(4,20,28,.66) 64%,rgba(4,20,28,.97) 100%),
+    radial-gradient(120% 80% at 80% 10%,rgba(13,124,138,.34),transparent 60%);
+}
+.hero-in{position:relative;z-index:2;max-width:var(--wrap);margin:0 auto;padding:0 22px 46px;width:100%;color:#fff}
+.hero .eyebrow{color:var(--gold2);margin-bottom:14px}
+.hero h1{font-size:clamp(38px,9.6vw,74px);font-weight:600;letter-spacing:-.02em;max-width:19ch}
+.hero h1 em{font-style:italic;color:var(--gold2);display:block;font-weight:500;font-size:.66em;margin-top:.14em;letter-spacing:-.01em}
+.hero p{max-width:46ch;color:rgba(255,255,255,.86);font-size:16px;margin:18px 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}
+.hero-strip div{display:flex;flex-direction:column}
+.hero-strip b{font-family:"Playfair Display",serif;font-size:24px;color:var(--gold2);line-height:1}
+.hero-strip span{font-size:10.5px;letter-spacing:.06em;color:rgba(255,255,255,.62);margin-top:6px;display:block;line-height:1.35}
+
+/* ---------- band ---------- */
+.band{background:var(--navy);color:#fff}
+.band-in{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.1);padding:0}
+.band-in > div{background:var(--navy);padding:20px 18px;display:flex;gap:12px;align-items:flex-start}
+.band-in b{display:block;font-size:14px;font-weight:700}
+.band-in span{font-size:12.5px;color:rgba(255,255,255,.6);display:block;margin-top:3px;line-height:1.5}
+.band-ico{color:var(--gold2);font-size:18px;line-height:1.4}
+@media(min-width:820px){.band-in{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- sections ---------- */
+.sec{padding:74px 0}
+.sec-alt{background:linear-gradient(180deg,#fff,var(--sand2))}
+.sec-dark{background:var(--navy);color:#fff}
+.sec-dark .lead,.sec-dark .fine{color:rgba(255,255,255,.66)}
+.sec-dark h2{color:#fff}
+.sec-head{margin-bottom:30px;max-width:70ch}
+.sec-head h2{font-size:clamp(28px,5.2vw,42px);margin:10px 0 12px}
+
+/* ---------- chips ---------- */
+.chips{display:flex;gap:9px;overflow-x:auto;padding:2px 2px 14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--navy);
+  padding:9px 17px;border-radius:999px;font-size:13.5px;font-weight:600;cursor:pointer;
+  white-space:nowrap;transition:.2s;
+}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* ---------- tour cards ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1020px){.grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+.card{
+  background:#fff;border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .35s ease,box-shadow .35s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 26px 60px -26px rgba(4,20,28,.5)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--navy2)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,20,28,.28) 0%,transparent 34%,rgba(4,20,28,.72) 100%)}
+.tag{
+  position:absolute;top:12px;inset-inline-start:12px;z-index:2;
+  background:rgba(4,20,28,.55);backdrop-filter:blur(6px);color:#fff;
+  font-size:11px;font-weight:700;letter-spacing:.06em;padding:5px 11px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.24);
+}
+.dur{
+  position:absolute;bottom:12px;inset-inline-end:12px;z-index:2;color:#fff;font-size:11.5px;
+  display:flex;align-items:center;gap:5px;background:rgba(4,20,28,.42);padding:4px 10px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px);
+}
+.card-body{padding:16px 17px 17px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.card-loc{font-size:12px;color:var(--teal);font-weight:600;margin-top:4px;letter-spacing:.02em}
+.card-desc{font-size:13.8px;color:var(--muted);margin:9px 0 0;line-height:1.65}
+.card-note{font-size:11.5px;color:#8a6d1f;background:rgba(201,162,39,.1);border-radius:8px;padding:6px 9px;margin-top:9px;line-height:1.5}
+.card-foot{margin-top:auto;padding-top:15px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{display:flex;flex-direction:column;line-height:1.15}
+.price b{font-family:"Playfair Display",serif;font-size:27px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+.price b small{font-size:14px;font-weight:600}
+.price span{font-size:11px;color:var(--muted);letter-spacing:.02em}
+.price.ask b{font-family:"Inter",sans-serif;font-size:13.5px;font-weight:700;color:var(--teal);letter-spacing:0}
+.add{
+  border:1.4px solid var(--navy);background:#fff;color:var(--navy);
+  padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;transition:.22s;
+}
+.add:hover{background:var(--navy);color:#fff}
+.add.ask{border-color:var(--teal);color:var(--teal)}
+.add.ask:hover{background:var(--teal);color:#fff}
+.add.done{background:var(--teal);border-color:var(--teal);color:#fff}
+
+/* ---------- why ---------- */
+.why-wrap{display:grid;gap:34px}
+@media(min-width:900px){.why-wrap{grid-template-columns:1.35fr .8fr;align-items:start;gap:52px}}
+.why-list{display:grid;gap:16px;margin-top:24px}
+.why-item{display:flex;gap:14px;align-items:flex-start}
+.why-num{
+  font-family:"Playfair Display",serif;font-size:20px;font-weight:700;color:var(--gold);
+  width:38px;height:38px;border-radius:50%;border:1px solid rgba(201,162,39,.45);
+  display:grid;place-items:center;flex:0 0 auto;
+}
+.why-item b{font-size:15.5px;display:block;font-weight:600;font-family:"Inter",sans-serif}
+.why-item p{margin:3px 0 0;font-size:13.8px;color:var(--muted);line-height:1.6}
+.owner{
+  background:var(--navy);color:#fff;border-radius:22px;padding:26px;text-align:center;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.owner::before{content:"";position:absolute;inset:-40% 40% 60% -30%;background:radial-gradient(circle,rgba(43,179,184,.28),transparent 65%)}
+.owner-ph{position:relative;width:118px;height:118px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;overflow:hidden;
+  border:1px solid rgba(232,207,139,.55);background:radial-gradient(circle at 35% 30%,rgba(232,207,139,.2),transparent 70%)}
+.owner-ph img{width:100%;height:100%;object-fit:cover}
+.owner-ph span{font-family:"Playfair Display",serif;font-size:34px;color:var(--gold2);letter-spacing:.06em}
+.owner b{display:block;font-size:17px}
+.owner i{font-style:normal;font-size:12.5px;color:var(--gold2);letter-spacing:.08em}
+.owner p{font-size:13px;color:rgba(255,255,255,.68);margin:12px 0 0;line-height:1.65}
+
+/* ---------- contact ---------- */
+.contact-wrap{display:grid;gap:32px}
+@media(min-width:900px){.contact-wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px}}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:1px;background:rgba(255,255,255,.12);border-radius:14px;overflow:hidden}
+.contact-list li{background:var(--navy);padding:15px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:14px}
+.contact-list li span{color:rgba(255,255,255,.6);font-size:12.5px}
+.contact-list li b{font-weight:600;text-align:end;direction:ltr}
+
+/* ---------- footer ---------- */
+.ftr{background:var(--ink);color:rgba(255,255,255,.72);padding:38px 0 30px;font-size:13px}
+.ftr-in{display:grid;gap:18px}
+@media(min-width:820px){.ftr-in{grid-template-columns:auto 1fr auto;align-items:center}}
+.ftr-brand{display:flex;align-items:center;gap:11px;color:#fff}
+.ftr-brand b{font-family:"Playfair Display",serif;letter-spacing:.16em;font-size:16px;display:block}
+.ftr-brand i{font-style:normal;font-size:11px;color:rgba(255,255,255,.5)}
+.ftr-nav{display:flex;gap:18px;flex-wrap:wrap}
+.ftr-nav a:hover{color:var(--gold2)}
+.ftr-note{margin:0;font-size:11.5px;color:rgba(255,255,255,.42)}
+
+/* ---------- fab / cart ---------- */
+.fab-wa{
+  position:fixed;bottom:18px;inset-inline-start:18px;z-index:55;
+  width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;
+  box-shadow:0 12px 28px -10px rgba(37,211,102,.8);transition:.25s;
+}
+.fab-wa:hover{transform:scale(1.06)}
+.fab-wa svg{width:27px;height:27px;fill:#fff}
+.cart-fab{
+  position:fixed;bottom:18px;inset-inline-end:18px;z-index:55;
+  display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;
+  padding:13px 18px;border-radius:999px;cursor:pointer;
+  box-shadow:0 14px 34px -12px rgba(4,20,28,.85);border:1px solid rgba(232,207,139,.4);
+}
+.cart-fab-txt{font-size:13px}
+.cart-fab-total{font-family:"Playfair Display",serif;font-size:19px;color:var(--gold2);font-weight:700}
+
+/* ---------- drawer ---------- */
+.drawer-veil{position:fixed;inset:0;background:rgba(4,20,28,.6);backdrop-filter:blur(3px);z-index:70;opacity:0;pointer-events:none;transition:.3s}
+.drawer-veil.on{opacity:1;pointer-events:auto}
+.drawer{
+  position:fixed;top:0;bottom:0;inset-inline-start:0;z-index:80;width:min(430px,94vw);
+  background:var(--sand);display:flex;flex-direction:column;
+  transform:translateX(-102%);transition:transform .34s cubic-bezier(.4,0,.2,1);
+  box-shadow:0 0 60px rgba(0,0,0,.35);
+}
+html[dir="rtl"] .drawer{transform:translateX(102%)}
+.drawer.on,html[dir="rtl"] .drawer.on{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-size:19px}
+.x{background:none;border:0;font-size:17px;cursor:pointer;color:var(--muted);padding:6px}
+.drawer-body{flex:1;overflow-y:auto;padding:16px 20px}
+.drawer-foot{padding:16px 20px 20px;border-top:1px solid var(--line);background:#fff}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.row.total b{font-family:"Playfair Display",serif;font-size:27px;color:var(--navy)}
+.line{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:64px;border-radius:11px;object-fit:cover;flex:0 0 auto}
+.line-main{flex:1;min-width:0}
+.line-main b{font-size:14px;display:block;line-height:1.35}
+.line-main span{font-size:11.5px;color:var(--muted)}
+.line-price{font-family:"Playfair Display",serif;font-size:18px;font-weight:700;color:var(--navy);white-space:nowrap}
+.qty{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin-top:8px;width:fit-content;background:#fff}
+.qty button{width:30px;height:29px;border:0;background:#fff;cursor:pointer;font-size:15px;color:var(--navy);line-height:1}
+.qty button:hover{background:var(--sand2)}
+.qty span{min-width:34px;text-align:center;font-size:13px;font-weight:700}
+.qty-lbl{font-size:10.5px;color:var(--muted);margin-inline-end:7px}
+.field{margin-top:14px}
+.field label{display:block;font-size:12.5px;font-weight:700;margin-bottom:6px;color:var(--navy)}
+.field input,.field textarea{
+  width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:11px;
+  font-family:inherit;font-size:14px;background:#fff;color:var(--ink);
+}
+.field textarea{resize:vertical;min-height:66px}
+.field input:focus,.field textarea:focus{outline:2px solid rgba(13,124,138,.35);border-color:var(--teal)}
+.field2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.empty{text-align:center;color:var(--muted);font-size:14px;padding:40px 10px}
+.empty b{display:block;color:var(--navy);font-size:16px;margin-bottom:6px}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;bottom:86px;left:50%;transform:translate(-50%,20px);z-index:90;
+  background:var(--navy);color:#fff;padding:11px 20px;border-radius:999px;font-size:13.5px;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);white-space:nowrap;
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .rv{opacity:1;transform:none}
+  .hero-bg{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- phones ---------- */
+@media(max-width:640px){
+  body{padding-bottom:74px}
+  /* the header keeps a pinned WhatsApp button on phones, so the floating one goes:
+     at 390px it sat on top of the trip prices */
+  .fab-wa{display:none}
+  .cart-fab{bottom:14px;inset-inline-end:14px;padding:10px 14px;gap:8px}
+  .cart-fab-total{font-size:17px}
+  .cart-fab-txt{font-size:12px}
+  .card-foot{flex-wrap:wrap;row-gap:10px}
+  .price b{font-size:24px}
+  .add{flex:1 1 100%}
+}
+
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Limo Tours">
+      <span class="brand-mark">LT</span>
+      <span class="brand-txt">
+        <b>LIMO TOURS</b>
+        <i>Marsa Alam · Red Sea</i>
+      </span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#tours">Tours</a>
+      <a href="#why">Why us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-actions">
+      <a class="btn btn-gold btn-sm" id="hdrWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-bg" id="heroBg">
+      <img id="heroImg" src="img/hero.webp" srcset="img/hero-sm.webp 900w, img/hero.webp 1800w"
+           sizes="100vw" width="1800" height="1013" alt="The Red Sea coast at Marsa Alam"
+           fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero-veil"></div>
+    <div class="hero-in">
+      <span class="eyebrow" id="heroEyebrow">Marsa Alam · Red Sea · Egypt</span>
+      <h1 id="heroTitle">The Red Sea<br><em>as you've never seen it</em></h1>
+      <p id="heroSub">Boat trips, snorkeling, desert safaris and beach days in Marsa Alam — published prices in euros, with hotel pickup and drop-off.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#tours">View tours</a>
+        <a class="btn btn-ghost" id="heroWa" href="#" target="_blank" rel="noopener">Book on WhatsApp</a>
+      </div>
+      <div class="hero-strip" id="heroStrip"></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-in" id="bandIn"></div>
+  </section>
+
+  <section class="sec" id="tours">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Tours</span>
+        <h2>Choose your trip</h2>
+        <p class="lead">Every trip with its price, duration and a short description. Prices are per person in euros; children 6–10 pay half.</p>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="toursGrid"></div>
+      <p class="fine" id="gridNote"></p>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="why">
+    <div class="wrap why-wrap">
+      <div class="why-txt">
+        <span class="eyebrow">Why us</span>
+        <h2>Organised trips, not guesswork</h2>
+        <div class="why-list" id="whyList"></div>
+      </div>
+      <aside class="owner" id="ownerCard"></aside>
+    </div>
+  </section>
+
+  <section class="sec sec-dark" id="contact">
+    <div class="wrap contact-wrap">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2>Book or ask</h2>
+        <p class="lead">Fastest way: message us on WhatsApp — we'll reply with the available dates and the exact price for your hotel.</p>
+        <div class="contact-actions">
+          <a class="btn btn-gold btn-lg" id="contactWa" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+          <a class="btn btn-ghost btn-lg" href="#tours">Pick a tour</a>
+        </div>
+        <p class="fine" id="contactNote">Payment and confirmation with your driver.</p>
+      </div>
+      <ul class="contact-list" id="contactList"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div class="ftr-brand">
+      <span class="brand-mark">LT</span>
+      <div><b>LIMO TOURS</b><i>Red Sea tours from Marsa Alam</i></div>
+    </div>
+    <nav class="ftr-nav">
+      <a href="#tours">Tours</a>
+      <a href="#why">Why us</a>
+      <a href="#contact">Contact</a>
+      <a href="https://limotours.shazli-manfaa.workers.dev/admin" target="_blank" rel="noopener">Admin</a>
+    </nav>
+    <p class="ftr-note" id="ftrNote"></p>
+  </div>
+</footer>
+
+<a class="fab-wa" id="fabWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.2 2.4.9 2.9.8 3.4.7.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.3c1.4.7 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3C4.1 15 3.7 13.5 3.7 12 3.7 7.4 7.4 3.7 12 3.7s8.3 3.7 8.3 8.3-3.7 8.2-8.3 8.2z"/></svg>
+</a>
+
+<div class="cart-fab" id="cartFab" hidden>
+  <span class="cart-fab-ico">🛒</span>
+  <span class="cart-fab-txt"><b id="cartFabCount">0</b> trips</span>
+  <span class="cart-fab-total" id="cartFabTotal">€0</span>
+</div>
+
+<div class="drawer-veil" id="drawerVeil"></div>
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="drawer-head">
+    <h3>Your trips</h3>
+    <button class="x" id="drawerClose" aria-label="Close">✕</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot">
+    <div class="row total"><span>Total</span><b id="cartTotal">€0</b></div>
+    <p class="fine">Prices in euros. Confirmation and payment with your driver.</p>
+    <button class="btn btn-gold btn-block" id="sendBtn">Continue on WhatsApp</button>
+    <p class="err" id="cartErr"></p>
+  </div>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script nonce="__NONCE__">
+(function () {
+  "use strict";
+
+  var CATS = {
+    sea: "Sea & Snorkeling",
+    beach: "Beaches",
+    culture: "Culture & History",
+    desert: "Desert Safari"
+  };
+  var UNIT_LABEL = { person: "per person", quad: "per quad", buggy: "per buggy", boat: "per boat" };
+  var CART_KEY = "limo_cart_en_v1";
+  // Intrinsic sizes of the photos in img/ (width, height).
+  var IMG_DIMS = {
+    hero: [1800, 1013], "hero-sm": [900, 506],
+    samadai: [1024, 768], mubarak: [720, 405], sataya: [1024, 1024], sataya2: [1024, 768],
+    hamata: [1024, 768], wadigemal: [1200, 800], luxor: [1024, 768], cairo: [1200, 798],
+    giza: [1200, 798], safari: [1024, 768], quad: [1024, 768], buggy: [1024, 768],
+    sharmluli: [1024, 768], abudabbab: [1024, 768]
+  };
+  function imgDims(key) {
+    var d = IMG_DIMS[key] || [1024, 768];
+    return ' width="' + d[0] + '" height="' + d[1] + '"';
+  }
+  var DATA = { settings: {}, tours: [] };
+  var cart = { items: [], date: "", name: "", hotel: "", notes: "" };
+  var filter = "all";
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function money(n) {
+    if (n == null || isNaN(n)) return "";
+    var v = Math.round(n * 100) / 100;
+    return "€" + (v % 1 === 0 ? v : v.toFixed(2));
+  }
+  function tourById(id) {
+    for (var i = 0; i < DATA.tours.length; i++) if (DATA.tours[i].id === id) return DATA.tours[i];
+    return null;
+  }
+  function waNum() { return String((DATA.settings && DATA.settings.whatsapp) || "").replace(/\D/g, ""); }
+  function waLink(text) {
+    return "https://wa.me/" + waNum() + "?text=" + encodeURIComponent(text);
+  }
+
+  /* ---------------- data load ---------------- */
+  function load() {
+    return fetch("data.json", { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        DATA = { settings: d.settings || {}, tours: (d.tours || []).filter(function (t) { return !t.hidden; }) };
+        // The saved cart can only be priced against the catalogue, so restore it here,
+        // once the tours are in memory, not before the fetch resolves.
+        loadCart();
+        paintAll();
+        paintCart();
+      })
+      .catch(function () { paintAll(); paintCart(); });
+  }
+
+  function paintAll() {
+    var s = DATA.settings;
+    document.title = (s.brand || "Limo Tours") + " — Red Sea tours from Marsa Alam";
+
+    var heroImg = $("#heroImg");
+    if (heroImg && s.heroImage) {
+      heroImg.src = "img/" + s.heroImage + ".webp";
+      if (s.heroImage === "hero") heroImg.srcset = "img/hero-sm.webp 900w, img/hero.webp 1800w";
+      else heroImg.removeAttribute("srcset");
+    }
+    if (s.heroTitle) $("#heroTitle").innerHTML = String(s.heroTitle).replace(/\n/g, "<br>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+    if (s.heroSub) $("#heroSub").textContent = s.heroSub;
+    if (s.heroEyebrow) $("#heroEyebrow").textContent = s.heroEyebrow;
+
+    var stats = s.stats || [];
+    $("#heroStrip").innerHTML = stats.map(function (x) {
+      return "<div><b>" + esc(x.value) + "</b><span>" + esc(x.label) + "</span></div>";
+    }).join("");
+
+    var band = s.band || [];
+    $("#bandIn").innerHTML = band.map(function (x) {
+      return '<div><span class="band-ico">' + esc(x.icon || "✦") + "</span><div><b>" + esc(x.title) +
+        "</b><span>" + esc(x.text) + "</span></div></div>";
+    }).join("");
+
+    var waHref = waLink(s.waHello || "Hello Limo Tours, I'd like to ask about your Marsa Alam tours.");
+    ["#hdrWa", "#heroWa", "#contactWa", "#fabWa"].forEach(function (sel) {
+      var el = $(sel);
+      if (el) el.href = waHref;
+    });
+
+    $("#whyList").innerHTML = (s.why || []).map(function (x, i) {
+      return '<div class="why-item"><span class="why-num">' + (i + 1) + "</span><div><b>" + esc(x.title) +
+        "</b><p>" + esc(x.text) + "</p></div></div>";
+    }).join("");
+
+    var o = s.owner || {};
+    $("#ownerCard").innerHTML =
+      '<div class="owner-ph">' + (o.image ? '<img src="img/' + esc(o.image) + '.webp" alt="' + esc(o.name || "") + '">' : "<span>LT</span>") + "</div>" +
+      "<b>" + esc(o.name || "Limo Tours") + "</b><i>" + esc(o.role || "Tours desk — Marsa Alam") + "</i>" +
+      "<p>" + esc(o.text || "") + "</p>";
+
+    $("#contactList").innerHTML = (s.contactRows || []).map(function (x) {
+      return "<li><span>" + esc(x.label) + "</span><b>" + esc(x.value) + "</b></li>";
+    }).join("");
+    $("#contactNote").textContent = s.payNote || "Payment and confirmation with your driver.";
+    $("#ftrNote").textContent = s.footerNote || "";
+    $("#gridNote").textContent = s.priceNote || "";
+
+    paintChips();
+    paintGrid();
+  }
+
+  /* ---------------- tours ---------------- */
+  function paintChips() {
+    var used = {};
+    DATA.tours.forEach(function (t) { used[t.cat] = (used[t.cat] || 0) + 1; });
+    var html = '<button class="chip on" data-cat="all">All tours</button>';
+    Object.keys(CATS).forEach(function (k) {
+      if (!used[k]) return;
+      html += '<button class="chip" data-cat="' + k + '">' + CATS[k] + "</button>";
+    });
+    $("#chips").innerHTML = html;
+    $$("#chips .chip").forEach(function (b) {
+      b.addEventListener("click", function () {
+        filter = b.getAttribute("data-cat");
+        $$("#chips .chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+        paintGrid();
+      });
+    });
+  }
+
+  function paintGrid() {
+    var list = DATA.tours.filter(function (t) { return filter === "all" || t.cat === filter; });
+    $("#toursGrid").innerHTML = list.map(function (t) {
+      var hasPrice = typeof t.price === "number" && t.price > 0;
+      var priceHtml = hasPrice
+        ? '<div class="price"><b>' + money(t.price) + "</b><span>" + (UNIT_LABEL[t.unit] || "per person") + " · in euros</span></div>"
+        : '<div class="price ask"><b>Price on request</b><span>depends on your hotel &amp; group</span></div>';
+      return '<article class="card rv" data-id="' + esc(t.id) + '">' +
+        '<div class="card-img">' +
+        (t.img ? '<img src="img/' + esc(t.img) + '.webp" alt="' + esc(t.ar) + '"' + imgDims(t.img) + ' loading="lazy" decoding="async">' : "") +
+        '<span class="tag">' + esc(CATS[t.cat] || "") + "</span>" +
+        (t.dur ? '<span class="dur">⏱ ' + esc(t.dur) + "</span>" : "") +
+        "</div>" +
+        '<div class="card-body">' +
+        "<h3>" + esc(t.ar) + "</h3>" +
+        (t.loc ? '<div class="card-loc">' + esc(t.loc) + "</div>" : "") +
+        '<p class="card-desc">' + esc(t.desc) + "</p>" +
+        (t.note ? '<div class="card-note">' + esc(t.note) + "</div>" : "") +
+        '<div class="card-foot">' + priceHtml +
+        (hasPrice
+          ? '<button class="add" data-add="' + esc(t.id) + '">Add to cart</button>'
+          : '<button class="add ask" data-ask="' + esc(t.id) + '">Ask for price</button>') +
+        "</div></div></article>";
+    }).join("");
+
+    $$("[data-add]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        addToCart(b.getAttribute("data-add"));
+        b.textContent = "Added ✓";
+        b.classList.add("done");
+        setTimeout(function () { b.textContent = "Add to cart"; b.classList.remove("done"); }, 1400);
+      });
+    });
+    $$("[data-ask]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var t = tourById(b.getAttribute("data-ask"));
+        if (!t) return;
+        window.open(waLink("Hello, could you tell me the price and availability for: " + t.ar + " (Limo Tours)?"), "_blank");
+      });
+    });
+    observe();
+  }
+
+  /* ---------------- cart ---------------- */
+  function loadCart() {
+    try {
+      var raw = localStorage.getItem(CART_KEY);
+      if (raw) {
+        var c = JSON.parse(raw);
+        if (c && Array.isArray(c.items)) cart = Object.assign(cart, c);
+      }
+    } catch (e) {}
+    // Prune lines for tours that no longer exist, but only once the catalogue has
+    // loaded: before that tourById() knows nothing and would empty a valid cart.
+    if (DATA.tours.length) {
+      cart.items = cart.items.filter(function (l) { return !!tourById(l.id); });
+    }
+  }
+  function saveCart() {
+    try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch (e) {}
+  }
+  function addToCart(id) {
+    var t = tourById(id);
+    if (!t || typeof t.price !== "number") return;
+    var line = null;
+    for (var i = 0; i < cart.items.length; i++) if (cart.items[i].id === id) line = cart.items[i];
+    if (!line) {
+      line = { id: id, adults: 0, children: 0 };
+      cart.items.push(line);
+    }
+    line.adults += 1;
+    saveCart(); paintCart(); openDrawer();
+  }
+  function lineTotal(l) {
+    var t = tourById(l.id);
+    if (!t || typeof t.price !== "number") return 0;
+    if (t.unit !== "person") return t.price * l.adults;
+    var kids = t.childPrice != null ? l.children : 0;
+    return t.price * l.adults + (t.childPrice != null ? t.childPrice * kids : 0);
+  }
+  function cartTotal() {
+    return cart.items.reduce(function (a, l) { return a + lineTotal(l); }, 0);
+  }
+  function paxCount() {
+    return cart.items.reduce(function (a, l) { return a + l.adults + l.children; }, 0);
+  }
+
+  function paintCart() {
+    var body = $("#drawerBody");
+    if (!cart.items.length) {
+      body.innerHTML = '<div class="empty"><b>Your cart is empty</b>Pick a tour below to get started.</div>';
+    } else {
+      body.innerHTML = cart.items.map(function (l) {
+        var t = tourById(l.id);
+        var unit = t.unit || "person";
+        var qty = '<div class="qty"><span class="qty-lbl">' + (unit === "person" ? "Adults" : (UNIT_LABEL[unit] || "Qty")) + "</span>" +
+          '<button data-dec="' + esc(l.id) + '" aria-label="Less">−</button><span>' + l.adults + "</span>" +
+          '<button data-inc="' + esc(l.id) + '" aria-label="More">+</button></div>';
+        var kids = "";
+        if (unit === "person" && t.childPrice != null) {
+          kids = '<div class="qty"><span class="qty-lbl">Children 6–10</span>' +
+            '<button data-cdec="' + esc(l.id) + '" aria-label="Less">−</button><span>' + l.children + "</span>" +
+            '<button data-cinc="' + esc(l.id) + '" aria-label="More">+</button></div>';
+        }
+        return '<div class="line"><img src="img/' + esc(t.img || "hero-sm") + '.webp" alt=""' + imgDims(t.img || "hero-sm") + '>' +
+          '<div class="line-main"><b>' + esc(t.ar) + "</b><span>" + money(t.price) + " " + (UNIT_LABEL[unit] || "") + "</span>" +
+          qty + kids + "</div>" +
+          '<div class="line-price">' + money(lineTotal(l)) + "</div></div>";
+      }).join("") +
+        '<div class="field"><label>Travel date</label><input type="date" id="cDate" value="' + esc(cart.date) + '"></div>' +
+        '<div class="field field2"><div><label>Your name</label><input id="cName" value="' + esc(cart.name) + '" placeholder="Full name"></div>' +
+        '<div><label>Hotel / area</label><input id="cHotel" value="' + esc(cart.hotel) + '" placeholder="Hotel name"></div></div>' +
+        '<div class="field"><label>Notes (optional)</label><textarea id="cNotes" placeholder="Children, special requests, questions…">' + esc(cart.notes) + "</textarea></div>";
+    }
+    $("#cartTotal").textContent = money(cartTotal());
+    $("#cartFabCount").textContent = cart.items.length;
+    $("#cartFabTotal").textContent = money(cartTotal());
+    $("#cartFab").hidden = cart.items.length === 0;
+
+    $$("[data-inc]").forEach(function (b) { b.onclick = function () { bump(b.getAttribute("data-inc"), "adults", 1); }; });
+    $$("[data-dec]").forEach(function (b) { b.onclick = function () { bump(b.getAttribute("data-dec"), "adults", -1); }; });
+    $$("[data-cinc]").forEach(function (b) { b.onclick = function () { bump(b.getAttribute("data-cinc"), "children", 1); }; });
+    $$("[data-cdec]").forEach(function (b) { b.onclick = function () { bump(b.getAttribute("data-cdec"), "children", -1); }; });
+
+    var d = $("#cDate");
+    if (d) {
+      var today = new Date();
+      var iso = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+      d.min = iso;
+      d.onchange = function () { cart.date = d.value; saveCart(); };
+    }
+    var nm = $("#cName"); if (nm) nm.oninput = function () { cart.name = nm.value; saveCart(); };
+    var ht = $("#cHotel"); if (ht) ht.oninput = function () { cart.hotel = ht.value; saveCart(); };
+    var nt = $("#cNotes"); if (nt) nt.oninput = function () { cart.notes = nt.value; saveCart(); };
+  }
+
+  function bump(id, field, delta) {
+    var l = cart.items.filter(function (x) { return x.id === id; })[0];
+    if (!l) return;
+    l[field] = Math.max(0, (l[field] || 0) + delta);
+    if (l.adults === 0 && l.children === 0) {
+      cart.items = cart.items.filter(function (x) { return x.id !== id; });
+    }
+    saveCart(); paintCart();
+  }
+
+  function buildMessage() {
+    var lines = ["*Booking request — Limo Tours*", ""];
+    lines.push("Name: " + (cart.name || "—"));
+    lines.push("Date: " + (cart.date || "—"));
+    var adults = cart.items.reduce(function (a, l) { return a + l.adults; }, 0);
+    var kids = cart.items.reduce(function (a, l) { return a + l.children; }, 0);
+    lines.push("Guests: " + adults + " adult" + (adults === 1 ? "" : "s") + (kids ? " + " + kids + " child" + (kids === 1 ? "" : "ren") : ""));
+    if (cart.hotel) lines.push("Hotel / area: " + cart.hotel);
+    lines.push("", "*Tours:*");
+    cart.items.forEach(function (l) {
+      var t = tourById(l.id);
+      var parts = [];
+      var unit = t.unit || "person";
+      if (unit === "person") {
+        parts.push(l.adults + " adult" + (l.adults === 1 ? "" : "s"));
+        if (l.children && t.childPrice != null) parts.push(l.children + " child" + (l.children === 1 ? "" : "ren"));
+      } else {
+        parts.push(l.adults + " " + (UNIT_LABEL[unit] || "").replace("per ", ""));
+      }
+      lines.push("• " + t.ar + " — " + parts.join(" + ") + " — " + money(lineTotal(l)));
+    });
+    lines.push("", "*Total: " + money(cartTotal()) + "*");
+    if (cart.notes) lines.push("", "Notes: " + cart.notes);
+    return lines.join("\n");
+  }
+
+  function sendOrder() {
+    var err = $("#cartErr");
+    err.textContent = "";
+    if (!cart.items.length) { err.textContent = "Your cart is empty."; return; }
+    if (!cart.date) { err.textContent = "Please choose your travel date."; return; }
+    if (!cart.name.trim()) { err.textContent = "Please write your name."; return; }
+    var msg = buildMessage();
+    var payload = {
+      name: cart.name, date: cart.date, hotel: cart.hotel, notes: cart.notes,
+      total: cartTotal(), pax: paxCount(),
+      items: cart.items.map(function (l) {
+        var t = tourById(l.id);
+        return { id: l.id, name: t.ar, adults: l.adults, children: l.children, sum: lineTotal(l) };
+      })
+    };
+    /* static GitHub Pages build: the order is delivered through the WhatsApp
+       message opened below; there is no server here to store it. */
+    window.open(waLink(msg), "_blank");
+  }
+
+  /* ---------------- drawer ---------------- */
+  function openDrawer() {
+    $("#drawer").classList.add("on");
+    $("#drawerVeil").classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  function closeDrawer() {
+    $("#drawer").classList.remove("on");
+    $("#drawerVeil").classList.remove("on");
+    document.body.style.overflow = "";
+  }
+
+  /* ---------------- reveal ---------------- */
+  var io = null;
+  function observe() {
+    if (!("IntersectionObserver" in window)) {
+      $$(".rv").forEach(function (e) { e.classList.add("in"); });
+      return;
+    }
+    if (!io) {
+      io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+    }
+    $$(".rv:not(.in)").forEach(function (e) { io.observe(e); });
+  }
+
+  /* ---------------- init ---------------- */
+  function init() {
+    paintCart();
+
+    $("#burger").addEventListener("click", function () {
+      $("#nav").classList.toggle("open");
+      $("#burger").classList.toggle("on");
+    });
+    $$("#nav a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        $("#nav").classList.remove("open");
+        $("#burger").classList.remove("on");
+      });
+    });
+
+    $("#cartFab").addEventListener("click", openDrawer);
+    $("#drawerClose").addEventListener("click", closeDrawer);
+    $("#drawerVeil").addEventListener("click", closeDrawer);
+    $("#sendBtn").addEventListener("click", sendOrder);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
+
+    var hdr = $("#hdr");
+    var onScroll = function () { hdr.classList.toggle("solid", window.scrollY > 40); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    $$("main section:not(.hero)").forEach(function (s) { s.classList.add("rv"); });
+    observe();
+
+    load();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+
+</script>
+</body>
+</html>
